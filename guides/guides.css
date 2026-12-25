@@ -1,0 +1,49 @@
+/* EZO Gear Buyer's Guides — landing page styles (layered on ../assets/css/style.css) */
+.gp-main { background: #fff; }
+.gp-wrap { max-width: 980px; margin: 0 auto; padding: 0 20px 72px; }
+.gp-crumb { padding: 20px 0 0; font-size: 13px; color: var(--ink-soft); }
+.gp-crumb a { color: var(--brand); }
+.gp-crumb span { margin: 0 6px; color: #94a3b8; }
+.gp-eyebrow { margin: 28px 0 10px; font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--brand); }
+.gp-wrap h1 { font-size: 34px; line-height: 1.25; margin: 0 0 24px; font-weight: 800; letter-spacing: -.01em; }
+.gp-quick { background: #f0f9ff; border-left: 4px solid var(--brand); border-radius: 0 12px 12px 0; padding: 18px 22px; font-size: 16px; color: #0f172a; margin: 0 0 24px; }
+.gp-quick strong { color: #0369a1; }
+.gp-convert { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 40px; }
+.gp-convert .btn { text-decoration: none; }
+.btn-wa { background: #25d366; color: #fff; box-shadow: 0 6px 18px rgba(37,211,102,.28); }
+.btn-wa:hover { transform: translateY(-2px); }
+.btn-lg { padding: 13px 24px; font-size: 15px; }
+.btn-outline { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+.btn-outline:hover { border-color: var(--brand); color: var(--brand); }
+.btn-primary { background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #fff; }
+.gp-sec { margin: 0 0 40px; }
+.gp-sec h2 { font-size: 23px; margin: 0 0 14px; font-weight: 800; }
+.gp-sec h3 { font-size: 17px; margin: 22px 0 8px; font-weight: 700; }
+.gp-sec p { color: #334155; font-size: 15px; margin: 0 0 14px; }
+.gp-sec ul, .gp-sec ol { color: #334155; font-size: 15px; padding-left: 22px; margin: 0 0 16px; }
+.gp-sec li { margin-bottom: 7px; }
+.gp-sec strong { color: #0f172a; }
+.gp-sec a { color: #0284c7; text-decoration: underline; }
+.gp-table-wrap { overflow-x: auto; margin: 18px 0 24px; }
+.gp-sec table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.gp-sec th, .gp-sec td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+.gp-sec th { background: #f5f7fa; font-weight: 700; color: #0f172a; }
+.gp-sec tbody tr:nth-child(even) { background: #fafbfc; }
+.gp-anchor { background: #f5f7fa; border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; }
+.gp-anchor ul { margin-bottom: 0; }
+.gp-faq { border: 1px solid var(--line); border-radius: 10px; margin-bottom: 10px; padding: 14px 18px; background: #fff; }
+.gp-faq summary { cursor: pointer; font-weight: 700; font-size: 15px; color: #0f172a; }
+.gp-faq p { margin: 10px 0 0; color: #334155; font-size: 14.5px; }
+.gp-related-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.gp-related-card { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; font-size: 14px; font-weight: 600; color: var(--ink) !important; text-decoration: none !important; background: #fff; }
+.gp-related-card:hover { border-color: var(--brand); color: var(--brand) !important; }
+.gp-next { background: #f0f9ff; border-radius: 14px; padding: 24px 26px; }
+.gp-hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.guide-card { display: block; padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: #fff; color: var(--ink) !important; text-decoration: none !important; }
+.guide-card:hover { box-shadow: var(--shadow); border-color: var(--brand); }
+.guide-card .gc-cat { font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--brand); margin-bottom: 8px; }
+.guide-card h3 { font-size: 17px; margin: 0 0 8px; font-weight: 800; }
+.guide-card p { font-size: 13.5px; color: var(--ink-soft); margin: 0 0 12px; }
+.guide-card .gc-cta { font-size: 13px; font-weight: 700; color: var(--brand); }
+.float-wa { position: fixed; right: 20px; bottom: 20px; width: 52px; height: 52px; border-radius: 50%; background: #25d366; color: #fff; font-size: 24px; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(37,211,102,.4); z-index: 60; }
+@media (max-width: 620px) { .gp-wrap h1 { font-size: 27px; } .gp-convert .btn { width: 100%; text-align: center; } }

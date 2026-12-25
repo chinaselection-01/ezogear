@@ -6,28 +6,28 @@ BASE = "https://ezogear.com/"
 SITE = "EZO Gear"
 
 # 1) hero keyword tagline (after the hero <p>)
-hero_tag = ('    <p class="seo-tag">🏭 China cheapest factory &nbsp;·&nbsp; 💰 Direct factory price '
-            '— wholesale gaming desks &amp; chairs, OEM/ODM.</p>\n')
+hero_tag = ('    <p class="seo-tag">📦 191 models &nbsp;·&nbsp; 🎨 OEM/ODM &nbsp;·&nbsp; '
+            '🚢 FOB Ningbo — prices quoted per inquiry.</p>\n')
 
 # 2) FAQ section + FAQPage JSON-LD, inserted before footer
 faq_items = [
-    ("Are you a direct factory or a trading company?",
-     "We are a China factory-direct supplier (Yiwu shanqing E‑commerce Firm). You get a direct factory price with no trading middlemen — lower cost and faster lead times."),
-    ("Are you the cheapest gaming chair factory in China?",
-     "As a China cheapest factory for gaming desks and chairs, we keep our direct factory price low through vertical production and OEM/ODM volume. Request a quote to compare against your current supplier."),
+    ("Are you a factory or a trading company?",
+     "We are an export supply company (Yiwu shanqing E‑commerce Firm) based in Yiwu, Zhejiang. We state our legal entity openly and do not hide the sourcing element. You get an FOB Ningbo quote tied to your model list and quantity."),
+    ("How do you price your gaming desks and chairs?",
+     "We quote per inquiry based on your model mix, quantity, customization and destination market, on FOB Ningbo terms. Send your list to compare against your current supplier."),
     ("What is your minimum order quantity (MOQ)?",
      "400 pcs per desk model. Gaming chairs support flexible mixed-container MOQ. All pricing is quoted on inquiry."),
     ("Do you provide OEM / ODM customization?",
      "Yes. Logo, colorway, fabric and packaging can be customized to your brand and target market."),
     ("Which port do you ship from and what is the trade term?",
      "FOB Ningbo. We ship worldwide for distributors, e-commerce sellers and OEM brands."),
-    ("Can I get a public price list?",
-     "No public price list — we quote a direct factory price per inquiry so it stays tied to your quantity, model mix and destination. Contact us for FOB pricing and lead time."),
+    ("Can I get a fixed price list?",
+     "We quote per inquiry so the price matches your quantity, model mix and destination. Contact us for FOB Ningbo pricing and lead time."),
 ]
 
 faq_html = ['<section class="section soft" id="faq">', '  <div class="wrap">',
             '    <h2>Frequently asked questions</h2>',
-            '    <p class="lead">Common questions from distributors and OEM buyers about our direct factory price and supply.</p>',
+            '    <p class="lead">Common questions from distributors and OEM buyers about our models, MOQ and FOB Ningbo terms.</p>',
             '    <div class="faq">']
 for q, a in faq_items:
     faq_html.append(f'      <div class="faq-item"><h4>{q}</h4><p>{a}</p></div>')
@@ -50,8 +50,8 @@ t = open(fn, encoding="utf-8").read()
 
 # inject hero tagline
 t = t.replace(
-    '    <p>We design and manufacture height-adjustable gaming desks and ergonomic gaming chairs for distributors, e-commerce and OEM brands worldwide. Request a quote — pricing shared on inquiry.</p>\n',
-    '    <p>We design and manufacture height-adjustable gaming desks and ergonomic gaming chairs for distributors, e-commerce and OEM brands worldwide. Request a quote — pricing shared on inquiry.</p>\n' + hero_tag,
+    '    <p>We supply height-adjustable gaming desks and ergonomic gaming chairs for distributors, e-commerce sellers and OEM brands worldwide. 191 catalogue models with OEM/ODM, MOQ 400 pcs and FOB Ningbo — request a quote for model-level pricing.</p>\n',
+    '    <p>We supply height-adjustable gaming desks and ergonomic gaming chairs for distributors, e-commerce sellers and OEM brands worldwide. 191 catalogue models with OEM/ODM, MOQ 400 pcs and FOB Ningbo — request a quote for model-level pricing.</p>\n' + hero_tag,
     1)
 
 # inject FAQ before footer
@@ -61,8 +61,8 @@ t = t.replace(marker, faq_block + "\n" + marker, 1)
 
 # 3) footer first column: weave keywords
 t = t.replace(
-    '<p style="font-size:14px;max-width:320px">Zhejiang Yiwu-based manufacturer of gaming desks and chairs. Wholesale, OEM and ODM for global buyers.</p>',
-    '<p style="font-size:14px;max-width:340px">China cheapest factory for gaming desks &amp; chairs. Direct factory price, wholesale, OEM and ODM for global buyers. Based in Yiwu, Zhejiang.</p>',
+    '<p style="font-size:14px;max-width:320px">Yiwu, Zhejiang-based supplier of gaming desks and chairs. 191 models, wholesale, OEM and ODM.</p>',
+    '<p style="font-size:14px;max-width:340px">Yiwu-based supplier of gaming desks &amp; chairs. 191 models, wholesale, OEM and ODM, FOB Ningbo.</p>',
     1)
 
 open(fn, "w", encoding="utf-8").write(t)

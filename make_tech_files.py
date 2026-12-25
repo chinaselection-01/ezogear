@@ -6,7 +6,7 @@ BASE = "https://ezogear.com/"
 
 # ---- llms.txt (GEO index for AI engines) ----
 llms = f"""# EZO Gear
-> China cheapest factory for gaming desks and chairs. Direct factory price, OEM/ODM, low MOQ, FOB Ningbo. Based in Yiwu, Zhejiang, China.
+> Gaming desks, gaming chairs and office/leisure chairs supplied by Yiwu shanqing E‑commerce Firm, based in Yiwu, Zhejiang, China. 191 catalogue models, OEM/ODM, MOQ 400 pcs per desk model, FOB Ningbo. Prices quoted on inquiry.
 
 ## Products
 - Gaming Tables (electric / manual height-adjustable, fixed & LED corner desks): {BASE}tables.html

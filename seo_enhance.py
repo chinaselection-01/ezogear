@@ -10,20 +10,20 @@ CO = "Yiwu shanqing E‑commerce Firm"
 # ---- per-page SEO metadata ----
 PAGES = {
     "index.html": {
-        "title": "EZO Gear — China's Cheapest Factory for Gaming Desks & Chairs | Direct Factory Price",
-        "desc": "China cheapest factory for gaming desks and chairs. Direct factory price, OEM/ODM, low MOQ 400 pcs. Wholesale gaming tables & ergonomic gaming chairs from Yiwu, Zhejiang.",
+        "title": "EZO Gear — Gaming Desks & Chairs Supply from Yiwu, China | OEM/ODM, MOQ 400",
+        "desc": "Yiwu-based supplier of 191 gaming desk and chair models with OEM/ODM, MOQ 400 pcs and FOB Ningbo shipment. Prices quoted per inquiry.",
     },
     "tables.html": {
-        "title": "Wholesale Gaming Desks — China Cheapest Factory | Direct Factory Price | EZO Gear",
-        "desc": "Buy gaming desks direct from China's cheapest factory. Electric & manual height-adjustable, fixed and LED corner desks. Direct factory price, MOQ 400, OEM/ODM, FOB Ningbo.",
+        "title": "Wholesale Gaming Desks from China | OEM/ODM, MOQ 400 | EZO Gear",
+        "desc": "Wholesale gaming desks from a Yiwu-based supplier. Electric & manual height-adjustable, fixed and LED corner desks — 46 models, MOQ 400, OEM/ODM, FOB Ningbo.",
     },
     "chairs.html": {
-        "title": "Wholesale Gaming Chairs — China Cheapest Factory | Direct Factory Price | EZO Gear",
-        "desc": "Buy gaming chairs direct from China's cheapest factory. Racing-style and ergonomic mesh chairs. Direct factory price, OEM/ODM, mixed-container MOQ, FOB Ningbo.",
+        "title": "Wholesale Gaming Chairs from China | OEM/ODM, Mixed-MOQ | EZO Gear",
+        "desc": "Wholesale racing-style and ergonomic gaming chairs from a Yiwu-based supplier. 20 models, OEM/ODM, mixed-container MOQ, FOB Ningbo.",
     },
     "contact.html": {
-        "title": "Request a Quote — Direct Factory Price | EZO Gear",
-        "desc": "Request direct factory price and FOB quote for gaming desks and chairs. China cheapest factory, MOQ 400 pcs, OEM/ODM. Reply within 24h.",
+        "title": "Request a Quote — FOB Ningbo Gaming Furniture | EZO Gear",
+        "desc": "Request an FOB Ningbo quote for gaming desks and chairs. 191 models, MOQ 400 pcs, OEM/ODM. Prices quoted per inquiry.",
     },
 }
 
@@ -55,9 +55,9 @@ def org_jsonld(fn):
                 "name": CO,
                 "url": BASE,
                 "logo": BASE + "assets/chairs/GC6111RED/GC6111-BLA-RED-2.jpg",
-                "description": ("China cheapest factory for gaming desks and chairs. "
-                                "We supply direct factory price wholesale gaming furniture with OEM/ODM, "
-                                "low MOQ and FOB Ningbo shipping from Yiwu, Zhejiang."),
+                "description": ("Yiwu shanqing E‑commerce Firm supplies 191 models of gaming desks, "
+                                "gaming chairs and office/leisure chairs with OEM/ODM and FOB Ningbo "
+                                "shipment. Based in Yiwu, Zhejiang."),
                 "email": "jojo@ezogear.com",
                 "telephone": "+86 15088255784",
                 "address": {
@@ -74,8 +74,8 @@ def org_jsonld(fn):
                 "@id": BASE + "#brand",
                 "name": SITE,
                 "url": BASE,
-                "description": ("Direct factory price gaming desk & chair brand. China cheapest factory for "
-                                "wholesale gaming furniture, OEM/ODM."),
+                "description": ("EZO Gear is a Yiwu-based gaming-furniture supply brand with a "
+                                "191-model catalogue, OEM/ODM and FOB Ningbo shipment."),
                 "logo": BASE + "assets/chairs/GC6111RED/GC6111-BLA-RED-2.jpg",
                 "sameAs": [BASE],
                 "areaServed": "Worldwide",
