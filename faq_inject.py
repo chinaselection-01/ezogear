@@ -12,7 +12,7 @@ hero_tag = ('    <p class="seo-tag">📦 191 models &nbsp;·&nbsp; 🎨 OEM/ODM 
 # 2) FAQ section + FAQPage JSON-LD, inserted before footer
 faq_items = [
     ("Are you a factory or a trading company?",
-     "We are an export supply company (Yiwu shanqing E‑commerce Firm) based in Yiwu, Zhejiang. We state our legal entity openly and do not hide the sourcing element. You get an FOB Ningbo quote tied to your model list and quantity."),
+     "We manufacture in our own factory and sell factory-direct. Export orders, contracts and shipping documents are handled through our Yiwu sales entity, Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行), Yiwu, Zhejiang. You get an FOB Ningbo quote tied to your model list and quantity."),
     ("How do you price your gaming desks and chairs?",
      "We quote per inquiry based on your model mix, quantity, customization and destination market, on FOB Ningbo terms. Send your list to compare against your current supplier."),
     ("What is your minimum order quantity (MOQ)?",
@@ -27,7 +27,7 @@ faq_items = [
 
 faq_html = ['<section class="section soft" id="faq">', '  <div class="wrap">',
             '    <h2>Frequently asked questions</h2>',
-            '    <p class="lead">Common questions from distributors and OEM buyers about our models, MOQ and FOB Ningbo terms.</p>',
+            '    <p class="lead">Common questions from distributors and OEM buyers about our factory, models, MOQ and FOB Ningbo terms.</p>',
             '    <div class="faq">']
 for q, a in faq_items:
     faq_html.append(f'      <div class="faq-item"><h4>{q}</h4><p>{a}</p></div>')
@@ -62,7 +62,7 @@ t = t.replace(marker, faq_block + "\n" + marker, 1)
 # 3) footer first column: weave keywords
 t = t.replace(
     '<p style="font-size:14px;max-width:320px">Yiwu, Zhejiang-based supplier of gaming desks and chairs. 191 models, wholesale, OEM and ODM.</p>',
-    '<p style="font-size:14px;max-width:340px">Yiwu-based supplier of gaming desks &amp; chairs. 191 models, wholesale, OEM and ODM, FOB Ningbo.</p>',
+    '<p style="font-size:14px;max-width:340px">Gaming desks &amp; chairs from our own factory. 191 models, wholesale, OEM and ODM, FOB Ningbo; export handled by Yiwu shanqing E‑commerce Firm.</p>',
     1)
 
 open(fn, "w", encoding="utf-8").write(t)

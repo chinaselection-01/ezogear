@@ -24,7 +24,8 @@ ORG = {
     'name': 'Yiwu shanqing E‑commerce Firm',
     'alternateName': 'EZO Gear',
     'url': BASE,
-    'description': ('Gaming-furniture supply brand operated by Yiwu shanqing E‑commerce Firm in '
+    'description': ('EZO Gear is the export brand of our own gaming-furniture factory. Export '
+                    'sales and documentation are handled by Yiwu shanqing E‑commerce Firm in '
                     'Yiwu, Zhejiang, China. 191 catalogue models of gaming desks, gaming chairs '
                     'and office/leisure chairs with OEM/ODM and FOB Ningbo shipment.'),
     'email': CONTACT_EMAIL,
@@ -39,20 +40,22 @@ ORG = {
 }
 
 # REDLINE: verified-not-true or unverified claims. Any hit -> abort, do not write file.
+# Confirmed structure: own factory (production) + Yiwu shanqing E-commerce Firm
+# (export/sales office). Self-claims of factory ownership are ALLOWED now;
+# still blocked: "cheapest", "no trading middlemen", and unverified
+# certifications / founding year / capacity / search numbers / public prices.
 REDLINE = [
     "china's cheapest factory", 'china cheapest factory', 'cheapest factory',
-    'cheapest gaming chair factory', 'direct factory price', 'factory-direct',
-    'factory direct', 'no trading middlemen', 'we are a china factory-direct supplier',
-    'yiwu-based manufacturer', 'zhejiang yiwu-based manufacturer',
-    'we design and manufacture', 'manufacturer of gaming desks',
-    'our own factory', 'our own production lines', 'we are a manufacturer',
+    'cheapest gaming chair factory', 'cheapest', 'no trading middlemen',
+    'we are a china factory-direct supplier',
     'iso 9001', 'iso-certified', 'sgs certified', 'tuv certified', 'lfgb',
     'fda certified', 'bsci certified', 'sedex', 'aql 2.5',
     'since 2002', '20 years', '20+ years', 'founded in 2002', 'established 2002',
     'not a trading company', 'audited partner factories', 'verified supplier',
     'indicative fob', 'reference fob', 'fob unit price', 'our fob price',
     'placeholder', 'google search console', 'monthly searches', 'searches per month',
-    'as featured in', 'media coverage'
+    'as featured in', 'media coverage',
+    'production capacity of', 'square meters', 'sqm factory', 'employees'
 ]
 
 LOGO_SVG = '''<svg class="logo-mark" viewBox="0 0 200 44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="EZO Gear">
@@ -185,7 +188,7 @@ FOOTER = '''<footer class="site-footer">
   <div class="wrap">
     <div class="foot-grid">
       <div><h5>Yiwu shanqing E‑commerce Firm</h5>
-        <p style="font-size:14px;max-width:340px">EZO Gear is a Yiwu-based gaming-furniture supply brand with a 191-model catalogue. Wholesale, OEM and ODM, FOB Ningbo.</p></div>
+        <p style="font-size:14px;max-width:340px">EZO Gear is the export brand of our own gaming-furniture factory, with a 191-model catalogue. Wholesale, OEM and ODM, FOB Ningbo; export handled by Yiwu shanqing E‑commerce Firm.</p></div>
       <div><h5>Explore</h5>
         <a href="../tables.html">Gaming Tables</a><a href="../chairs.html">Gaming Chairs</a>
         <a href="../leisure.html">Leisure Chairs</a><a href="../blog.html">Blog / Insights</a>

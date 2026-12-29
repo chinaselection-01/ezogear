@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# DEPRECATED generator: do NOT re-run as-is. It would overwrite the richer
+# llms.txt (wording guidelines + 3 registered guides) and sitemap.xml now live.
+# Wording below is kept aligned with the confirmed own-factory structure only
+# so no stale claims remain in the repo.
 import os
 
 BASE = "https://ezogear.com/"
 
 # ---- llms.txt (GEO index for AI engines) ----
 llms = f"""# EZO Gear
-> Gaming desks, gaming chairs and office/leisure chairs supplied by Yiwu shanqing E‑commerce Firm, based in Yiwu, Zhejiang, China. 191 catalogue models, OEM/ODM, MOQ 400 pcs per desk model, FOB Ningbo. Prices quoted on inquiry.
+> Gaming desks, gaming chairs and office/leisure chairs manufactured in our own factory and exported through Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行), Yiwu, Zhejiang, China. 191 catalogue models, OEM/ODM, MOQ 400 pcs per desk model, FOB Ningbo. Prices quoted on inquiry.
 
 ## Products
 - Gaming Tables (electric / manual height-adjustable, fixed & LED corner desks): {BASE}tables.html
@@ -25,7 +29,8 @@ llms = f"""# EZO Gear
 - Gaming Chair vs Office Chair — Spec Comparison + Bulk Sourcing Guide: {BASE}gaming-chair-vs-office-chair.html
 
 ## Company
-- Legal entity: Yiwu shanqing E‑commerce Firm
+- Manufacturing: our own gaming-furniture factory (factory-direct production)
+- Export / order-handling entity: Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行)
 - Location: Yiwu, Zhejiang, China
 - Email: jojo@ezogear.com
 - Tel / WhatsApp: 0086 15088255784

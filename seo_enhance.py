@@ -11,15 +11,15 @@ CO = "Yiwu shanqing E‑commerce Firm"
 PAGES = {
     "index.html": {
         "title": "EZO Gear — Gaming Desks & Chairs Supply from Yiwu, China | OEM/ODM, MOQ 400",
-        "desc": "Yiwu-based supplier of 191 gaming desk and chair models with OEM/ODM, MOQ 400 pcs and FOB Ningbo shipment. Prices quoted per inquiry.",
+        "desc": "Gaming desks and chairs from our own factory — 191 models, OEM/ODM, MOQ 400 pcs, FOB Ningbo. Export handled by Yiwu shanqing E‑commerce Firm. Prices quoted on inquiry.",
     },
     "tables.html": {
         "title": "Wholesale Gaming Desks from China | OEM/ODM, MOQ 400 | EZO Gear",
-        "desc": "Wholesale gaming desks from a Yiwu-based supplier. Electric & manual height-adjustable, fixed and LED corner desks — 46 models, MOQ 400, OEM/ODM, FOB Ningbo.",
+        "desc": "Wholesale gaming desks from our own factory. Electric & manual height-adjustable, fixed and LED corner desks — 46 models, MOQ 400, OEM/ODM, FOB Ningbo.",
     },
     "chairs.html": {
         "title": "Wholesale Gaming Chairs from China | OEM/ODM, Mixed-MOQ | EZO Gear",
-        "desc": "Wholesale racing-style and ergonomic gaming chairs from a Yiwu-based supplier. 20 models, OEM/ODM, mixed-container MOQ, FOB Ningbo.",
+        "desc": "Wholesale racing-style and ergonomic gaming chairs from our own factory. 20 models, OEM/ODM, mixed-container MOQ, FOB Ningbo.",
     },
     "contact.html": {
         "title": "Request a Quote — FOB Ningbo Gaming Furniture | EZO Gear",
@@ -74,8 +74,9 @@ def org_jsonld(fn):
                 "@id": BASE + "#brand",
                 "name": SITE,
                 "url": BASE,
-                "description": ("EZO Gear is a Yiwu-based gaming-furniture supply brand with a "
-                                "191-model catalogue, OEM/ODM and FOB Ningbo shipment."),
+                "description": ("EZO Gear is the export brand of our own gaming-furniture factory, "
+                                "with a 191-model catalogue, OEM/ODM and FOB Ningbo shipment; export "
+                                "orders are handled by Yiwu shanqing E‑commerce Firm."),
                 "logo": BASE + "assets/chairs/GC6111RED/GC6111-BLA-RED-2.jpg",
                 "sameAs": [BASE],
                 "areaServed": "Worldwide",
