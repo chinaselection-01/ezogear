@@ -1,0 +1,965 @@
+# EZO Gear — Full Site Text Corpus (GEO)
+
+> Canonical site: https://ezogear.com/
+> Structured summary: https://ezogear.com/llms.txt
+
+========================================================================
+URL: https://ezogear.com/autofull-m6-ultra-2-review.html
+========================================================================
+Home
+Chairs
+Desks
+Leisure
+Blog
+Get a Quote
+Feature-Leading Gaming Chair Review · 2026
+AutoFull M6 Ultra+ 2.0 Review: What the Heating, Cooling and Shiatsu Massage Do Well — and Where It Still Falls Short
+Official IEM & ESL 2026 chair, tested by GamesRadar+ and Notebookcheck: a flat wide seat, dynamic lumbar, seat ventilation/heating and shiatsu massage, plus the noise, plug and armrest-tension trade-offs.
+EZO Gear · Yiwu, Zhejiang
+Published 2026-12-29
+Reading time ~8 min
+← Back to Blog
+In this review
+Quick answer
+AutoFull M6 Ultra+ 2.0 at a glance
+What buyers praise
+What buyers complain about
+Develop a comparable chair
+FAQ
+Sources and method
+Quick answer. The AutoFull M6 Ultra+ 2.0 (MSRP US$999.99, commonly US$600–800) is a feature-led flagship rather than a plain racing chair: seat heating and cooling, dual massage including shiatsu lumbar rollers, dynamic auto-tracking lumbar support, 720° mechanical armrests, a 160° recline with retractable footrest, and a 396 lbs / 180 kg load rating — the highest in GamesRadar+'s recommended set and above Secretlab. GamesRadar+ calls it "a must-see" and Notebookcheck praises the adaptive lumbar, back massage and seat heating. The trade-offs are real: the seat vibration and cooling fan are noisy, the massage is "more gimmicky" in GamesRadar+'s words, armrest adjustment lacks tension and scuffs, there is no backrest heating, and the review unit shipped with a US/China Type A plug plus travel adapter rather than an EU plug.
+Independent review, not a supplier claim: The brand reviewed on this page is an independent third party. Its name, logos and trademarks belong to their respective owner. EZO Gear is not an authorized supplier, licensee, distributor or affiliate of this brand, and no endorsement or manufacturing relationship is implied. We summarize publicly visible customer and reviewer feedback strictly as market research to show B2B buyers what specifications matter, and we use our own factory photography for our development offer. No third-party logo is reproduced as our own.
+Item
+Published / reported detail
+Model
+AutoFull M6 Ultra+ 2.0 (also listed as M6 Ultra 2.0); Official IEM & ESL 2026
+Price
+US$999.99 / £999 MSRP; typically US$600–800 street
+Seat
+Wide flat seat, 20.1 in wide × 18.5 in deep, perforated PU leather, no high side bolsters
+Load / size
+396 lbs (180 kg) max; height 48.4–51.9 in
+Lumbar
+Dynamic auto-tracking lumbar + shiatsu kneading modules (3 speeds)
+Thermal
+Seat heating (3 levels) and seat ventilation fan (3 levels), rechargeable battery
+Armrests / recline
+720° mechanical armrests; 160° recline with integrated pull-out footrest
+Colorways
+Black & Gold, White & Blue
+AutoFull M6 Ultra+ 2.0 photographed in a hands-on review. Photo shown for editorial review only; trademark and image copyright belong to AutoFull / the original photographer.
+What buyers and reviewers praise
+A genuinely flat, wide seat. Both GamesRadar+ and Notebookcheck single out the seat shape. Sitting cross-legged or in relaxed positions does not dig into the thighs the way high-bolster racing seats do, and the flat surface is easier to keep clean of crumbs.
+Dynamic lumbar that tracks you. Notebookcheck found "the adaptive lumbar support is especially comfortable," and GamesRadar+ lists "intuitive dynamic lumbar support" among its reasons to buy — a step up from fixed or strap-on lumbar cushions.
+Heating and cooling that actually work. GamesRadar+ calls the heating and cooling "powerful"; Notebookcheck reports the seat heat feels good in winter and the fan gets air circulating on hot days, both with three levels controlled from a side panel.
+Shiatsu back massage and high load rating. Notebookcheck preferred the backrest's rotating kneading modules to the seat vibration, calling them pleasant and useful for loosening the lower back. At 180 kg, the base and frame are built heavier than most competitors.
+What buyers and reviewers complain about
+Noise and gimmick risk. Notebookcheck lists "some extra features are quite loud" as a con — the seat vibration and especially the cooling fan draw criticism. GamesRadar+ says the massage function is "more gimmicky" than the core ergonomics.
+Armrest tension and wear. GamesRadar+ flags that "arm rests could use more tension in adjustments" and noticed scuffing and slight wear on the armrest surface after two months of sliding under a desk.
+Missing comfort functions and plug mismatch. Notebookcheck notes there is no backrest heating, and the EU review unit arrived with a Type A (US/China) plug plus a travel adapter instead of a native EU plug.
+Assembly and price. The box has 25+ parts and a 36 kg carton; Notebookcheck puts assembly at 30–60 minutes, GamesRadar+ just over an hour. At US$600–999 it sits well above the volume Amazon price band.
+What these complaints mean for your own product line
+This chair shows where the premium gaming-seat market is heading: active thermal comfort and auto-adjusting lumbar are now real differentiators, not gimmicks — provided the motors are quiet and the electronics are certified for the destination market. For a private-label development program, the practical upgrades are a quieter brushless fan and vibration motor, a native region-specific plug and low-voltage safety certification (CE/UKCA/UL as required), a higher-tension armrest pivot with a replaceable soft top, backrest heating if your market is cold, and a flat wide seat shell that fits cross-legged sitting. Electronics add BOM cost and warranty exposure, so validate them with a small pilot run before a full container.
+Develop a comparable chair in your own brand
+If you are an importer, Amazon private-label seller or esports brand reading this review, the useful takeaway is not which logo to copy. It is which complaint you can remove from your own product. Every weakness listed above maps to a spec you can control: gas-lift grade, steel frame thickness, foam density and firmness, lumbar mechanism, armrest reinforcement, base width, upholstery abrasion rating, odor and low-VOC board and glue, and carton drop-test strength.
+Own factory · OEM / ODM
+EZO Gear builds gaming chairs to your specification
+We manufacture in our own factory and sell factory-direct, with export orders, contracts and shipping documents handled by our Yiwu sales office, Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行). Our catalogue carries 191 models across gaming desks, racing-style and ergonomic gaming chairs, and office/leisure chairs.
+OEM/ODM covers dimensions, load rating, foam firmness, lumbar and armrest hardware, fabric or PU leather, colorway, logo and retail packaging. MOQ 400 pcs per desk model, with flexible mixed-container options for chairs; FOB Ningbo. Pricing is quoted per inquiry.
+Request a quote →   jojo@ezogear.com  ·  Tel / WhatsApp 0086 15088255784
+Want the 2026 catalog + FOB Ningbo quotation?
+Send us the specs you want to improve — load capacity, foam firmness, armrest construction, upholstery, logo and target price band — and we will reply with matching models, a sample plan and an FOB quote.
+Contact EZO Gear →
+Frequently asked questions
+Are you an OEM supplier to AutoFull?
+No. AutoFull is an independent third party and its trademarks belong to their owner. EZO Gear has no authorization, license or supply relationship with them. This article is an independent review of publicly available feedback, used to explain what B2B buyers should specify when developing their own private-label range.
+Can you make a chair comparable to the AutoFull model under my own brand?
+Yes. We manufacture racing-style and ergonomic gaming chairs in our own factory to your dimensions, structure, foam firmness, upholstery, colorway, logo and retail packaging. We can specify gas-lift class, steel frame thickness, base load rating, lumbar mechanism and armrest reinforcement to target the exact failure points discussed above.
+What is your MOQ and can I mix models in one container?
+MOQ is 400 pcs per desk model; gaming chairs support flexible mixed-container MOQ, so you can combine several SKUs in one shipment. Pricing is quoted per inquiry based on model mix, quantity, customization and destination market.
+What are your shipping terms?
+FOB Ningbo, with export handled by our Yiwu sales office, Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行). Contact jojo@ezogear.com or WhatsApp 0086 15088255784 for a quote and lead time.
+Pros and cons are summarized from publicly visible Amazon.com / Amazon.eu customer review sections, the "Customers say" review-topic summaries, and published hands-on reviews, checked on 2026-12-29. Ratings, review counts, prices and best-seller ranks change over time. Short review phrases are quoted for factual reference; all opinions belong to their original reviewers. Brand names are used for factual market commentary only and all trademarks belong to their respective owners.
+Sources checked: GamesRadar+ hands-on review (two months of testing), Notebookcheck hands-on review published 16 December 2026, AutoFull official product listing, and Amazon.es Best Sellers in Computer Gaming Chairs.
+EZO Gear — gaming desks & chairs manufactured in our own factory, exported through Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行), Yiwu, Zhejiang, China. 191 models, OEM/ODM, MOQ 400 pcs per desk model, FOB Ningbo.
+jojo@ezogear.com  ·  Tel / WhatsApp 0086 15088255784  ·  Blog  ·  Contact
+
+========================================================================
+URL: https://ezogear.com/blog.html
+========================================================================
+Home
+Gaming Tables
+Gaming Chairs
+Leisure Chairs
+Blog
+About
+Get a Quote
+Insights / B2B Sourcing
+Blog & Sourcing Reports
+Practical B2B reports on sourcing gaming furniture from China — cost structure, MOQ and lead times, quality control, and side-by-side buying guides. Written for distributors, resellers and OEM buyers.
+Sourcing Gaming Desks from China in 2026: A Buyer's Cost, MOQ & Quality Report
+Desk types and which fits your market, what drives unit cost, realistic MOQ and lead times, the QC checkpoints that protect margin, and the mistakes B2B buyers keep making.
+Read the report →
+Gaming Chair vs Office Chair for Esports Lounges & Resellers: Spec Comparison + Bulk Sourcing Guide
+A spec-by-spec comparison, which chair to pick by business type, and a bulk sourcing spec sheet you can paste straight into a purchase order.
+Read the guide →
+Wholesale Gaming Desk Supplier in China — MOQ, OEM & FOB Guide
+Quick-answer buyer landing page: electric, manual and fixed desk specs, MOQ 400 pcs per model, OEM/ODM customization and FOB Ningbo terms, plus a side-by-side model table.
+Secretlab TITAN Evo Review (2025/2026): Award-Winning Ergonomics, Real Owner Pros & Cons, and How to Build a Comparable Chair
+Independent Secretlab TITAN Evo review based on published awards and real owner feedback: pros, cons, firmness, armrest and tilt complaints, and OEM/ODM development guidance by EZO Gear.
+Read the review →
+AutoFull M6 Ultra+ 2.0 Review: Heated, Ventilated & Massage Gaming Chair — Hands-On Pros, Cons and OEM Development Guide
+Independent AutoFull M6 Ultra+ 2.0 review from hands-on tests: heating, cooling, shiatsu massage, dynamic lumbar, 180 kg load, pros and cons, and private-label development guidance by EZO Gear.
+GTPLAYER Gaming Chair Review: #1 Amazon Best Seller — Real Buyer Pros, Cons and What to Upgrade in Your Own Version
+Independent GTPLAYER gaming chair review from Amazon customer reviews: #1 Best Seller rating, comfort, assembly, durability and armrest complaints, plus OEM/ODM development guidance by EZO Gear.
+Homall Gaming Chair Review: 77,000+ Amazon Ratings — What Buyers Like, Why It Breaks, and How to Build a More Durable Version
+Independent Homall gaming chair review from 77,000+ Amazon ratings: assembly, value, comfort vs. wobble, armrest and weld durability, and OEM/ODM development guidance by EZO Gear.
+N-GEN GAMING Chair Review: Amazon Top Seller — Buyer Pros, Cons and How to Develop a More Reliable Version
+Independent N-GEN GAMING chair review from Amazon buyer feedback: value, assembly, lumbar and footrest vs. gas-lift failure, cushioning and stability, plus OEM/ODM development guidance by EZO Gear.
+Want the 2026 catalog + FOB Ningbo quotation?
+We'll send the PDF catalog and FOB Ningbo pricing for the models you're interested in.
+Email us for the catalog →
+Low MOQ 400 pcs · Mixed-container for chairs · FOB Ningbo · Reply within 24h · Free pre-shipment QC photos
+Yiwu shanqing E‑commerce Firm
+Yiwu, Zhejiang-based supplier of gaming desks and chairs. 191 models, wholesale, OEM and ODM.
+Products
+Blog / Insights
+Request Quote
+Contact
+jojo@ezogear.com
+Tel / WhatsApp: 0086 15088255784
+Inquiry form
+© 2026 Yiwu shanqing E‑commerce Firm · Yiwu, Zhejiang, China · All prices quoted on inquiry.
+
+========================================================================
+URL: https://ezogear.com/chairs.html
+========================================================================
+Home
+Gaming Tables
+Gaming Chairs
+Leisure Chairs
+Blog
+About
+Get a Quote
+Home › Gaming Chairs
+Racing-style ergonomic gaming chairs with adjustable backrest, armrests and lumbar support. Click a model to view the photo gallery, then request a quote.
+Yiwu shanqing E‑commerce Firm
+Yiwu, Zhejiang-based supplier of gaming desks and chairs. 191 models, wholesale, OEM and ODM.
+Products
+Blog / Insights
+Request Quote
+Contact
+jojo@ezogear.com
+Tel / WhatsApp: 0086 15088255784
+Inquiry form
+© 2026 Yiwu shanqing E‑commerce Firm · Yiwu, Zhejiang, China · All prices quoted on inquiry.
+
+========================================================================
+URL: https://ezogear.com/contact.html
+========================================================================
+Home
+Gaming Tables
+Gaming Chairs
+Leisure Chairs
+Blog
+About
+Get a Quote
+Home › Request a Quote
+Request a Quote
+Tell us the models and quantities you need. We'll reply with FOB pricing, lead time and shipping options. (This form opens your email app — no data is stored on our server.)
+Name *
+Company *
+Email *
+Country / Region
+Models & quantities of interest
+Send inquiry via email
+Or reach us directly:
+Yiwu shanqing E‑commerce Firm
+Email: jojo@ezogear.com
+Tel / WhatsApp: 0086 15088255784
+Yiwu, Zhejiang-based supplier of gaming desks and chairs. 191 models, wholesale, OEM and ODM.
+Products
+Blog / Insights
+Request Quote
+Contact
+jojo@ezogear.com
+Inquiry form
+© 2026 Yiwu shanqing E‑commerce Firm · Yiwu, Zhejiang, China · All prices quoted on inquiry.
+
+========================================================================
+URL: https://ezogear.com/gaming-chair-vs-office-chair.html
+========================================================================
+Home
+Gaming Tables
+Gaming Chairs
+Leisure Chairs
+Blog
+About
+Get a Quote
+B2B Buying Guide · 2026
+Gaming Chair vs Office Chair for Esports Lounges & Resellers: Spec Comparison + Bulk Sourcing Guide
+The "gaming chair vs office chair" question isn't about which is better — it's about which fits the use case, the margin and the buyer. This guide compares them spec-by-spec and gives you a bulk sourcing spec sheet.
+EZO Gear · Yiwu, Zhejiang
+Published 2026-11-02
+Reading time ~6 min
+← Back to Blog
+In this guide
+At a glance: the comparison
+Gaming chair deep dive
+Office / ergonomic chair deep dive
+Which to choose by business type
+Bulk sourcing spec sheet (PO checklist)
+MOQ & customization
+For an internet café, an esports lounge, or a reseller building a chair SKU, the decision is rarely "which is the better chair." It's which chair matches the sitting pattern, the brand image and the price band of the buyer you're serving. Below is the spec-level comparison, then a checklist you can drop straight into a purchase order.
+1. At a glance: the comparison
+Dimension
+Gaming chair
+Office / ergonomic chair
+Primary use
+Esports, streaming, young buyers
+Corporate, long desk work
+Build
+Bucket seat, tall back, racing look
+Mesh or padded back, neutral look
+Adjustability
+Recline 90–180°, 2–4D armrests
+Lumbar, tilt tension, seat depth
+Padding
+High-density foam, plush
+Breathable mesh, firmer support
+Aesthetics
+Flashy, RGB / PU, brandable
+Neutral, blends into office
+Heavy-use lifespan
+2–4 years (café tempo)
+5–8 years (corporate)
+Best channel
+Resale volume + cafés
+Corporate / education tenders
+2. Gaming chair deep dive
+The parts that decide whether a gaming chair survives commercial use:
+Gas lift class. Class 3 or Class 4 is the durable tier; avoid Class 1 / 2 for any chair that will be sat in 8+ hours a day.
+Base. Nylon five-star is standard; aluminum five-star lasts longer under heavy users.
+Foam density. Aim for 50+ kg/m³ — low-density foam collapses and "feels cheap" within a season.
+Cover. PU is easy to wipe (good for cafés); fabric breathes better for long sessions.
+Recline & armrests. 2D/3D/4D armrests and a footrest add cost but sell well in the consumer channel.
+Reality check: the bucket seat that looks great in photos is not ideal for >4 hours of continuous sitting. For cafés with session-based use it's perfect; for 8-hour corporate shifts, pair it with an ergonomic option.
+3. Office / ergonomic chair deep dive
+Mesh back keeps users cool through long sitting — the reason corporate buyers default here.
+Adjustable lumbar + headrest reduce complaint rates in tender specifications.
+Tilt tension + seat-depth adjustment fit a wider range of body sizes, which matters for shared spaces.
+Trade-off: less "brandable" visually, so weaker as a hero SKU for a gaming-focused storefront.
+4. Which to choose by business type
+Business type
+Recommended
+Why
+Internet café / esports lounge
+Gaming chairs
+Brand vibe, photo-friendly, session-based use fits the bucket seat
+E-commerce reseller
+Both
+Gaming for volume; ergonomic for the premium tier
+Corporate / education tender
+Office / ergonomic
+Mesh + adjustability meet spec sheets
+Desk bundle
+Match the desk style
+A gaming desk + gaming chair bundle converts better than a mixed message
+5. Bulk sourcing spec sheet (PO checklist)
+Write these into every chair PO so the delivered goods match the sample:
+Gas lift class (Class 3 / 4) and certified load rating
+Base material (nylon vs aluminum five-star)
+Foam density (kg/m³)
+Cover material (PU / fabric / mesh) and colour
+Armrest type (fixed / 2D / 3D / 4D) and recline range
+Certifications required for your market (e.g. BIFMA, EN 1335 for EU)
+Logo / colorway / carton for OEM branding
+6. MOQ & customization
+Chairs support a mixed-container MOQ — combine several SKUs in one container to reach volume.
+OEM / ODM: logo, colorway and packaging customized to your brand and market.
+Trade term FOB Ningbo; most inquiries answered within 24h.
+Get the 2026 chair catalog + FOB quote
+Tell us your business type and target price band — we'll propose a gaming + ergonomic chair mix that fills a container and matches your market.
+Email us your chair brief →
+Mixed-container MOQ · OEM branding · FOB Ningbo · Reply within 24h · Free pre-shipment QC photos
+Browse the live catalogs: Gaming Chairs and Leisure / Office Chairs. Or request a quote directly.
+EZO Gear is a gaming-furniture manufacturer with its own factory, serving global B2B buyers through its Yiwu sales office, Yiwu shanqing E‑commerce Firm. This guide is for general sourcing guidance; specific specs, MOQ and pricing are confirmed per inquiry. Written 2026-11-02.
+Yiwu shanqing E‑commerce Firm
+Yiwu, Zhejiang-based supplier of gaming desks and chairs. 191 models, wholesale, OEM and ODM.
+Products
+Blog / Insights
+Request Quote
+Contact
+jojo@ezogear.com
+Tel / WhatsApp: 0086 15088255784
+Inquiry form
+© 2026 Yiwu shanqing E‑commerce Firm · Yiwu, Zhejiang, China · All prices quoted on inquiry.
+
+========================================================================
+URL: https://ezogear.com/gaming-desk-sourcing-report.html
+========================================================================
+Home
+Gaming Tables
+Gaming Chairs
+Leisure Chairs
+Blog
+About
+Get a Quote
+B2B Sourcing Report · 2026
+Sourcing Gaming Desks from China in 2026: A Buyer's Cost, MOQ & Quality Report
+For distributors, e-commerce sellers and OEM brands — what really drives unit cost, what a realistic MOQ and lead time look like, the QC checkpoints that protect your margin, and the mistakes that quietly eat into profit.
+EZO Gear · Yiwu, Zhejiang
+Published 2026-11-02
+Reading time ~7 min
+← Back to Blog
+In this report
+Why source gaming desks from China
+Desk types & which fits your market
+What actually drives the cost
+MOQ & lead time reality
+QC checkpoints before shipment
+Common mistakes B2B buyers make
+How EZO Gear works with distributors
+China is still the default sourcing base for gaming desks, and for good reason: the supply chain for steel tubing, powder coating, lift motors, controllers, board and packaging sits within a short drive of the Yiwu / Zhejiang cluster. But "cheapest factory" is not the same as "best value." This report focuses on total landed cost and consistency — the numbers that actually decide whether a container makes or loses money for you.
+1. Why source gaming desks from China
+The cluster advantage is real but specific. A single Yiwu-based workshop can run electric-lift, manual-crank, fixed and RGB lines side by side, which means:
+Shorter iteration. Hardware, motors and packaging are sourced locally, so a design change or a new SKU can be sampled in days, not months.
+Mixed production. You can fill a container with several desk models plus chairs, instead of waiting to hit a huge single-SKU volume.
+Cost transparency. Because every component is sourced in-market, a competent factory can show you the bill-of-materials (BOM) that explains the price.
+The trap: the lowest quoted unit price is often the most expensive container you'll ever receive — because the savings came out of tube thickness, motor grade or carton strength. We cover how to protect against that in sections 3 and 5.
+2. Desk types & which fits your market
+Pick the type from the demand you already have, not from what looks flashy in a showroom.
+Type
+Best for
+Typical features
+Relative BOM
+Electric height-adjustable
+Standing-desk trend, offices, premium gamers
+Dual motor, memory presets, anti-collision, load 60–120 kg
+High
+Manual crank
+Budget standing option
+No power, hand crank, mid stability
+Medium
+Fixed gaming desk
+Mass market, internet cafés
+RGB edge, cup holder, headphone hook
+Low
+Z-leg / T-leg
+Stability-focused buyers
+Wider base, less wobble at height
+L-shaped corner
+Streamers, dual-monitor setups
+Extra desktop area, cable channels
+Medium–High
+RGB LED corner
+Esports lounges, visual appeal
+Edge lighting, remote control
+See the live models in our Gaming Tables catalog.
+3. What actually drives the cost
+Unit price is just the sum of components. Specify these in your PO and you remove the room for "down-speccing."
+Component
+What moves the price
+Buyer tip
+Steel frame / legs
+Tube thickness (≈1.2–2.0 mm) and coating quality
+Write the mm in the contract; thicker = sturdier and pricier
+Desktop
+MDF vs particle vs tempered glass vs carbon-look; thickness 15–25 mm; lamination grade
+Specify material + thickness + edge banding
+Electric mechanism
+Single vs dual motor, lift speed, load rating, noise level
+Dual motor + ≥100 kg load for commercial use
+Manual mechanism
+Crank gear quality
+Test 50+ cycles before sign-off
+Accessories
+Cable tray, grommets, RGB, hooks, cup holder
+Each item adds BOM — price the bundle
+Packaging
+Mail-order drop-test carton vs standard
+E-commerce fulfillment needs the stronger carton
+Certifications
+CE / UL for motors, RoHS
+Mandatory for EU / US; confirm before quoting
+Rule of thumb: if a quote is 15–25% below the market without an obvious volume reason, assume a spec line was quietly dropped. Ask for the BOM, not just the price.
+4. MOQ & lead time reality
+Desk MOQ is commonly 400 pcs per model. At EZO Gear the desk MOQ is 400 pcs/model.
+Chairs usually support a mixed-container MOQ — you combine several chair SKUs in one container to reach the volume.
+Lead time typically runs 15–30 days after deposit and artwork approval, scaling with order volume and customization depth. Confirm per order; treat any fixed number as a starting point, not a guarantee.
+Container math: a 40HQ holds several thousand desks depending on model footprint — plan your SKU mix to fill the container rather than chase a single-SKU minimum.
+5. QC checkpoints before shipment
+These are the checkpoints that separate a smooth re-order from a chargeback:
+Pre-production sample sign-off. Keep a "golden sample" sealed and referenced in every PO.
+In-line checks. Tube thickness, desktop lamination, motor load test during production — not just at the end.
+Pre-shipment. Carton drop-test, full function test (lift cycle), colour and logo accuracy.
+Photo / video QC report plus random inspection (AQL) on first orders.
+Third-party inspection for the initial shipment if the margin is tight.
+6. Common mistakes B2B buyers make
+Chasing the lowest unit price → higher defect and damage rate that erodes the margin you thought you saved.
+Not writing tube thickness / motor grade into the PO → receive a down-specced good that "matches the photo."
+Ignoring packaging for e-commerce fulfillment → transit damage claims you can't pass back.
+Confusing EXW with FOB → surprised by who arranges and pays for inland freight and loading.
+No golden-sample retention → a quality dispute with no reference point to resolve it.
+7. How EZO Gear works with distributors
+Our own factory + Yiwu sales office: We manufacture in our own factory; export orders, contracts and shipping documents are handled by Yiwu shanqing E‑commerce Firm, based in Yiwu, Zhejiang.
+190+ SKUs across gaming desks, gaming chairs and leisure / office chairs.
+OEM / ODM: logo, colorway and packaging customized to your brand and market.
+MOQ 400 pcs per desk model; mixed-container MOQ for chairs; FOB Ningbo; reply within 24h.
+Request the 2026 catalog + FOB Ningbo quotation
+We'll send the PDF catalog and FOB Ningbo pricing for the models you're interested in. Tell us your target market and we'll flag the right SKU mix.
+Email us for the catalog →
+Low MOQ 400 pcs · Mixed-container for chairs · FOB Ningbo · Reply within 24h · Free pre-shipment QC photos
+Prefer to talk numbers first? Request a quote or browse the Gaming Tables catalog and Gaming Chairs catalog.
+EZO Gear is a gaming-furniture manufacturer with its own factory, serving global B2B buyers through its Yiwu sales office, Yiwu shanqing E‑commerce Firm. This report is for general sourcing guidance; specific pricing, MOQ and lead times are confirmed per inquiry. Written 2026-11-02.
+Yiwu shanqing E‑commerce Firm
+Yiwu, Zhejiang-based supplier of gaming desks and chairs. 191 models, wholesale, OEM and ODM.
+Products
+Blog / Insights
+Request Quote
+Contact
+jojo@ezogear.com
+Tel / WhatsApp: 0086 15088255784
+Inquiry form
+© 2026 Yiwu shanqing E‑commerce Firm · Yiwu, Zhejiang, China · All prices quoted on inquiry.
+
+========================================================================
+URL: https://ezogear.com/gtplayer-gaming-chair-review.html
+========================================================================
+Home
+Chairs
+Desks
+Leisure
+Blog
+Get a Quote
+Amazon Best Seller Review · 2026
+GTPLAYER Gaming Chair Review: Why It Sells So Well on Amazon, and the Complaints That Point to Your Next Product
+A review of GTPLAYER's footrest and lumbar-support chairs from Amazon customer feedback: value, easy assembly and FSC-certified wood vs. armrest welds, hard seats and mixed sturdiness.
+EZO Gear · Yiwu, Zhejiang
+Published 2026-12-29
+Reading time ~8 min
+← Back to Blog
+In this review
+Quick answer
+GTPLAYER at a glance
+What buyers praise
+What buyers complain about
+Develop a comparable chair
+FAQ
+Sources and method
+Quick answer. GTPLAYER holds the #1 Best Seller slot in Computer Gaming Chairs on Amazon.com with its footrest + lumbar-pillow model (4.4/5 from about 17,056 ratings, roughly US$85–110), and also leads the broader Gaming Chairs chart. Buyers consistently like the value for money, clear labeled assembly instructions, removable headrest and lumbar pillows, pull-out footrest and sleek racing look; the chair cushion uses FSC-certified wood (FSC-C210798). The recurring complaints are durability and sturdiness — 900 buyers mention sturdiness with 472 negative, and 819 mention durability, with armrests coming loose or welds breaking, a hard seat on Big & Tall versions, misleading "vibration only" lumbar massage, occasional chemical odor, and split or damaged cartons with missing parts.
+Independent review, not a supplier claim: The brand reviewed on this page is an independent third party. Its name, logos and trademarks belong to their respective owner. EZO Gear is not an authorized supplier, licensee, distributor or affiliate of this brand, and no endorsement or manufacturing relationship is implied. We summarize publicly visible customer and reviewer feedback strictly as market research to show B2B buyers what specifications matter, and we use our own factory photography for our development offer. No third-party logo is reproduced as our own.
+Item
+Published / reported detail
+Rank
+#1 Best Seller in Computer Gaming Chairs (Amazon.com); #1 in Gaming Chairs
+Core listing
+B09xopEbL, Pearl White / Black, footrest + headrest + lumbar pillow
+Rating
+4.4 / 5 from ~17,056 global ratings; 1,000+ bought in past month
+Price band
+~US$85–110 (standard); Big & Tall 350 lb version up to ~US$180
+Dimensions / load
+~20"D × 20.5"W × 49–51"H; listed 250–350 lbs depending on version
+Materials
+PU / faux leather, steel frame, FSC-certified wood cushion core (FSC-C210798)
+Warranty
+30-day free replacement or refund; 1-year free replacement or repair (listing)
+GTPLAYER Big & Tall gaming chair with footrest, product image shown for editorial review only. Trademark and image copyright belong to GTPLAYER.
+What buyers and reviewers praise
+Comfort and recline for the price. On the B0CL6WP463 footrest model, 797 of 1,065 comfort mentions are positive: "The footrest is an absolute game-changer... great neck support, making it easy to lean back and relax." Another: "Comfort, style, and functionality are all here, making it worth every penny."
+Assembly experience. 602 of 685 assembly mentions are positive: "clear instructions and labeled parts," "didn't take long at all." This is a recurring strength across GTPLAYER's Amazon listings and its own store reviews (140,000+ store ratings at 4.5).
+Looks and features. All 346 "looks great" mentions on one listing are positive, and 159 of 187 massage-feature mentions are positive — the footrest, head pillow and USB-powered vibrating lumbar are perceived as premium extras at a budget price.
+Value tier. 358 of 476 value mentions are positive, with buyers describing it as the best option in the entry-level price band: "Obviously it's not a high-end gaming chair. It's the budget version and fits that market."
+What buyers and reviewers complain about
+Armrests and welds are the weak link. "Sturdiness" draws 900 mentions with 472 negative on B0CL6WP463. Representative: "I've used this chair until the welds on the arm broke off and I welded them back," and "the arms keep coming loose." Another listing: "the arms broke apart literally after like a week of owning this chair."
+Hard seat on Big & Tall versions. A reviewdetector analysis of the Big & Tall model (4.3/5, 3,091 ratings) flags a "very hard seat" and notes two reviewers said it is not truly big and tall: "It has a VERY HARD seat... Assembly was super easy... Everything is good except the hard seat."
+Massage and footrest quality. "The 'massager'... is not a massager at all. It simply lightly vibrates, which felt misleading," writes one buyer. Others note the footrest has no stoppers and can slide out entirely, or needs to be relatively close to a USB port with no on/off switch.
+Odor and shipping damage. A strong chemical smell appears in negative reviews, and shoppers report boxes that arrived broken with the chair visible, split shipments or missing wheels/parts — a packaging and QC issue rather than a design flaw.
+What these complaints mean for your own product line
+GTPLAYER is a textbook case of winning the Amazon price band with features and clean assembly, then losing stars on structural durability. A private-label version can take the same feature set — footrest, pillows, recline, low price — and remove the returns by upgrading the four failure points: reinforce the armrest-to-seat bracket with thicker gauge steel and through-bolts instead of short threaded studs, use a denser graduated foam with a softer top layer rather than uniformly hard padding, specify low-odor PU leather and water-based adhesive with a ventilation period before packing, and upgrade the carton with corner protectors and a drop test. Those changes cost a few dollars per unit and directly attack the negative review themes.
+Develop a comparable chair in your own brand
+If you are an importer, Amazon private-label seller or esports brand reading this review, the useful takeaway is not which logo to copy. It is which complaint you can remove from your own product. Every weakness listed above maps to a spec you can control: gas-lift grade, steel frame thickness, foam density and firmness, lumbar mechanism, armrest reinforcement, base width, upholstery abrasion rating, odor and low-VOC board and glue, and carton drop-test strength.
+Own factory · OEM / ODM
+EZO Gear builds gaming chairs to your specification
+We manufacture in our own factory and sell factory-direct, with export orders, contracts and shipping documents handled by our Yiwu sales office, Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行). Our catalogue carries 191 models across gaming desks, racing-style and ergonomic gaming chairs, and office/leisure chairs.
+OEM/ODM covers dimensions, load rating, foam firmness, lumbar and armrest hardware, fabric or PU leather, colorway, logo and retail packaging. MOQ 400 pcs per desk model, with flexible mixed-container options for chairs; FOB Ningbo. Pricing is quoted per inquiry.
+Request a quote →   jojo@ezogear.com  ·  Tel / WhatsApp 0086 15088255784
+Want the 2026 catalog + FOB Ningbo quotation?
+Send us the specs you want to improve — load capacity, foam firmness, armrest construction, upholstery, logo and target price band — and we will reply with matching models, a sample plan and an FOB quote.
+Contact EZO Gear →
+Frequently asked questions
+Are you an OEM supplier to GTPLAYER?
+No. GTPLAYER is an independent third party and its trademarks belong to their owner. EZO Gear has no authorization, license or supply relationship with them. This article is an independent review of publicly available feedback, used to explain what B2B buyers should specify when developing their own private-label range.
+Can you make a chair comparable to the GTPLAYER model under my own brand?
+Yes. We manufacture racing-style and ergonomic gaming chairs in our own factory to your dimensions, structure, foam firmness, upholstery, colorway, logo and retail packaging. We can specify gas-lift class, steel frame thickness, base load rating, lumbar mechanism and armrest reinforcement to target the exact failure points discussed above.
+What is your MOQ and can I mix models in one container?
+MOQ is 400 pcs per desk model; gaming chairs support flexible mixed-container MOQ, so you can combine several SKUs in one shipment. Pricing is quoted per inquiry based on model mix, quantity, customization and destination market.
+What are your shipping terms?
+FOB Ningbo, with export handled by our Yiwu sales office, Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行). Contact jojo@ezogear.com or WhatsApp 0086 15088255784 for a quote and lead time.
+Pros and cons are summarized from publicly visible Amazon.com / Amazon.eu customer review sections, the "Customers say" review-topic summaries, and published hands-on reviews, checked on 2026-12-29. Ratings, review counts, prices and best-seller ranks change over time. Short review phrases are quoted for factual reference; all opinions belong to their original reviewers. Brand names are used for factual market commentary only and all trademarks belong to their respective owners.
+Sources checked: Amazon.com Best Sellers in Gaming Chairs and Computer Gaming Chairs (checked 29 December 2026), GTPLAYER Amazon listing "Customers say" topic summaries (B09xopEbL, B0CL6WP463), GTPLAYER official store reviews, and reviewdetector.ai analysis of the Big & Tall model (1 December 2026).
+EZO Gear — gaming desks & chairs manufactured in our own factory, exported through Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行), Yiwu, Zhejiang, China. 191 models, OEM/ODM, MOQ 400 pcs per desk model, FOB Ningbo.
+jojo@ezogear.com  ·  Tel / WhatsApp 0086 15088255784  ·  Blog  ·  Contact
+
+========================================================================
+URL: https://ezogear.com/homall-gaming-chair-review.html
+========================================================================
+Home
+Chairs
+Desks
+Leisure
+Blog
+Get a Quote
+Amazon High-Volume Brand Review · 2026
+Homall Gaming Chair Review: The Bulk-Market Benchmark, Its Real Weak Spots, and What to Upgrade
+With more than 77,000 ratings and an Amazon's Choice badge, Homall defines the entry-level racing chair. Here is what the reviews say about value, assembly, comfort, wobbling armrests and welds that fail after months.
+EZO Gear · Yiwu, Zhejiang
+Published 2026-12-29
+Reading time ~8 min
+← Back to Blog
+In this review
+Quick answer
+Homall at a glance
+What buyers praise
+What buyers complain about
+Develop a comparable chair
+FAQ
+Sources and method
+Quick answer. Homall (ASIN B01MRZ02TL / B08CX6VBTP) is one of the highest-volume gaming chairs on Amazon: 4.3–4.4/5 across roughly 74,000–78,000 ratings, an Amazon's Choice badge, and a price around US$89.99. It is built around a 1.8 mm steel frame, Class 3 gas lift rated to 300 lbs, high-density shaping foam and PU leather, with a removable headrest and lumbar pillow and 90°–155° recline. Buyers praise easy assembly (2,878 of 3,435 mentions positive), value for money (2,574 of 3,615 positive) and looks. The dominant complaint is stability and long-term durability: 1,591 of 2,532 sturdiness mentions are negative, with wobbly or loose armrests, squeaks, and welds or mechanisms failing after a few months. Comfort is split (3,724 positive vs 2,357 negative), and tall buyers (6'5") find it too small.
+Independent review, not a supplier claim: The brand reviewed on this page is an independent third party. Its name, logos and trademarks belong to their respective owner. EZO Gear is not an authorized supplier, licensee, distributor or affiliate of this brand, and no endorsement or manufacturing relationship is implied. We summarize publicly visible customer and reviewer feedback strictly as market research to show B2B buyers what specifications matter, and we use our own factory photography for our development offer. No third-party logo is reproduced as our own.
+Item
+Published / reported detail
+Core ASINs
+B01MRZ02TL (White, 77,515 ratings), B08CX6VBTP (Grey, 73,982 ratings)
+Rating / rank
+4.3–4.4 / 5; Amazon's Choice; top-10 in Computer Gaming Chairs / Video Game Chairs
+Price
+~US$89.99 (entry-level band)
+Frame / gas lift
+1.8 mm steel frame; Class 3 gas lift, 300 lbs max; rubber casters
+Upholstery / foam
+PU leather, high-density shaping foam; GRS recycled-material certification on B01MRZ02TL
+Adjustment
+90°–155° recline, height adjustable, removable headrest and lumbar pillow, 360° swivel
+Variants
+Multiple colors plus a footrest + massage-lumbar version (~3,500 ratings, 4.3/5)
+Homall racing-style gaming chair, product image shown for editorial review only. Trademark and image copyright belong to Homall.
+What buyers and reviewers praise
+Assembly and value are the strongest cards. "Super easy assembly and only took about 25 minutes doing it alone, and I feel that the chair itself is made very high quality," writes one verified buyer. Another: "Great bang for your buck if you like chairs with big seats."
+Appearance and color accuracy. 2,773 of 2,901 appearance mentions are positive; buyers say the colors match the photos and the racing styling looks more expensive than the price.
+Headrest and lumbar pillows. 976 of 1,337 back-support mentions are positive: "The neck and lumbar supports are easily adjusted to give great support and comfort."
+Proven volume. With 200+ bought in the past week on the white listing alone and a 2016 first-available date, Homall has years of review history — useful as a benchmark for what the mass market accepts at ~US$90.
+What buyers and reviewers complain about
+Wobble, loose armrests and weld failures. 1,591 of 2,532 sturdiness mentions are negative. "Cheap, wobbly. One of the armrests was loose within a week. Now the entire chair tilts left/right noticeably after a month of use." Another: "Was a good chair, but after 6 months the weld holding the right adjustable part just completely broke. Cheaply made."
+Comfort is a coin flip over long sessions. 2,357 of 6,081 comfort mentions are negative. "This chair is comfortable. However, it can get kind of uncomfortable after about 8 hours of use." Others report a stiff seat cushion, raised side edges digging into thighs, and armrests with no padding.
+Size and noise. A 6'5" buyer: "this chair is way too small for me." Multiple reviews mention squeaking after a month, pillows that slide around, and a base that "pops" or sinks after 10 months.
+Warranty clarity. Third-party buyer guides note the 1-year warranty terms are not clearly spelled out, a recurring complaint at this price tier.
+What these complaints mean for your own product line
+Homall sets the mass-market bar at ~US$90, and its review base tells you exactly where the margin for a better product sits: structural durability and all-day comfort. A private-label upgrade does not need a radical redesign — move from a Class 3 to a Class 4 gas lift, thicken the armrest mounting plate and use lock nuts or thread-locking inserts so armrests do not work loose, add a gusset or full circumferential weld at the backrest bracket, use a two-layer foam seat (supportive base plus a softer top layer) with rounded bolster edges, and run a 20,000-cycle tilt and armrest fatigue test plus a carton drop test. Those are concrete, testable claims you can put on a listing to justify a US$10–20 premium and cut return rates.
+Develop a comparable chair in your own brand
+If you are an importer, Amazon private-label seller or esports brand reading this review, the useful takeaway is not which logo to copy. It is which complaint you can remove from your own product. Every weakness listed above maps to a spec you can control: gas-lift grade, steel frame thickness, foam density and firmness, lumbar mechanism, armrest reinforcement, base width, upholstery abrasion rating, odor and low-VOC board and glue, and carton drop-test strength.
+Own factory · OEM / ODM
+EZO Gear builds gaming chairs to your specification
+We manufacture in our own factory and sell factory-direct, with export orders, contracts and shipping documents handled by our Yiwu sales office, Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行). Our catalogue carries 191 models across gaming desks, racing-style and ergonomic gaming chairs, and office/leisure chairs.
+OEM/ODM covers dimensions, load rating, foam firmness, lumbar and armrest hardware, fabric or PU leather, colorway, logo and retail packaging. MOQ 400 pcs per desk model, with flexible mixed-container options for chairs; FOB Ningbo. Pricing is quoted per inquiry.
+Request a quote →   jojo@ezogear.com  ·  Tel / WhatsApp 0086 15088255784
+Want the 2026 catalog + FOB Ningbo quotation?
+Send us the specs you want to improve — load capacity, foam firmness, armrest construction, upholstery, logo and target price band — and we will reply with matching models, a sample plan and an FOB quote.
+Contact EZO Gear →
+Frequently asked questions
+Are you an OEM supplier to Homall?
+No. Homall is an independent third party and its trademarks belong to their owner. EZO Gear has no authorization, license or supply relationship with them. This article is an independent review of publicly available feedback, used to explain what B2B buyers should specify when developing their own private-label range.
+Can you make a chair comparable to the Homall model under my own brand?
+Yes. We manufacture racing-style and ergonomic gaming chairs in our own factory to your dimensions, structure, foam firmness, upholstery, colorway, logo and retail packaging. We can specify gas-lift class, steel frame thickness, base load rating, lumbar mechanism and armrest reinforcement to target the exact failure points discussed above.
+What is your MOQ and can I mix models in one container?
+MOQ is 400 pcs per desk model; gaming chairs support flexible mixed-container MOQ, so you can combine several SKUs in one shipment. Pricing is quoted per inquiry based on model mix, quantity, customization and destination market.
+What are your shipping terms?
+FOB Ningbo, with export handled by our Yiwu sales office, Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行). Contact jojo@ezogear.com or WhatsApp 0086 15088255784 for a quote and lead time.
+Pros and cons are summarized from publicly visible Amazon.com / Amazon.eu customer review sections, the "Customers say" review-topic summaries, and published hands-on reviews, checked on 2026-12-29. Ratings, review counts, prices and best-seller ranks change over time. Short review phrases are quoted for factual reference; all opinions belong to their original reviewers. Brand names are used for factual market commentary only and all trademarks belong to their respective owners.
+Sources checked: Amazon.com Homall listings B01MRZ02TL, B08CX6VBTP and B0C4Q7M3VC "Customers say" review-topic summaries (checked 29 December 2026), and ultimategamechair.com buyer guide.
+EZO Gear — gaming desks & chairs manufactured in our own factory, exported through Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行), Yiwu, Zhejiang, China. 191 models, OEM/ODM, MOQ 400 pcs per desk model, FOB Ningbo.
+jojo@ezogear.com  ·  Tel / WhatsApp 0086 15088255784  ·  Blog  ·  Contact
+
+========================================================================
+URL: https://ezogear.com/
+========================================================================
+Home
+Gaming Tables
+Gaming Chairs
+Leisure Chairs
+Blog
+About
+Get a Quote
+Pro-Level Gaming Desks & Chairs
+Engineered in Yiwu, Zhejiang
+We supply height-adjustable gaming desks and ergonomic gaming chairs for distributors, e-commerce sellers and OEM brands worldwide. 191 catalogue models with OEM/ODM, MOQ 400 pcs and FOB Ningbo — request a quote for model-level pricing.
+🏭 Our own factory  ·  📦 191 models  ·  🎨 OEM/ODM  ·  🚢 FOB Ningbo — prices quoted per inquiry.
+Browse Gaming Tables
+Browse Gaming Chairs
+16+Desk & chair models
+400 pcsMOQ per model
+OEM / ODMCustom branding
+FOBNingbo
+Two product lines
+Pick a category to see the full wholesale catalog. All specs and MOQs are listed; prices are quoted on request.
+Electric & manual height-adjustable desks, fixed desks and LED corner desks.
+View 8 models →
+Racing-style ergonomic chairs in white, black/red, black/pink and more.
+Why EZO Gear
+A gaming-furniture manufacturer with our own factory, serving B2B buyers with factory-direct pricing and clear terms — 191 models with OEM/ODM, MOQ 400 pcs per desk model and FOB Ningbo shipment. Export orders are handled through our Yiwu sales office.
+Our own factory
+We manufacture in our own factory — factory-direct pricing and quality control, with export orders handled by our Yiwu sales office.
+OEM / ODM
+Logo, colorway and packaging customized to your brand and market.
+Flexible MOQ
+Start from 400 pcs per model with mixed-container options for chairs.
+Ready to get a quote?
+Tell us your models and quantities — we'll reply with FOB pricing and lead time.
+Request a Quote
+Frequently asked questions
+Common questions from distributors and OEM buyers about our factory, models, MOQ and FOB Ningbo terms.
+Are you a factory or a trading company?
+We manufacture in our own factory and sell factory-direct. Export orders, contracts and shipping documents are handled through our Yiwu sales entity, Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行), Yiwu, Zhejiang. You get an FOB Ningbo quote tied to your model list and quantity.
+How do you price your gaming desks and chairs?
+We quote per inquiry based on your model mix, quantity, customization and destination market, on FOB Ningbo terms. Send your list to compare against your current supplier.
+What is your minimum order quantity (MOQ)?
+400 pcs per desk model. Gaming chairs support flexible mixed-container MOQ. All pricing is quoted on inquiry.
+Do you provide OEM / ODM customization?
+Yes. Logo, colorway, fabric and packaging can be customized to your brand and target market.
+Which port do you ship from and what is the trade term?
+FOB Ningbo. We ship worldwide for distributors, e-commerce sellers and OEM brands.
+Can I get a fixed price list?
+We quote per inquiry so the price matches your quantity, model mix and destination. Contact us for FOB Ningbo pricing and lead time.
+Yiwu shanqing E‑commerce Firm
+Gaming desks & chairs from our own factory. 191 models, wholesale, OEM and ODM, FOB Ningbo; export handled by Yiwu shanqing E‑commerce Firm.
+Products
+Blog / Insights
+Request Quote
+Contact
+jojo@ezogear.com
+Tel / WhatsApp: 0086 15088255784
+Inquiry form
+© 2026 Yiwu shanqing E‑commerce Firm · Yiwu, Zhejiang, China · All prices quoted on inquiry.
+
+========================================================================
+URL: https://ezogear.com/leisure.html
+========================================================================
+Home
+Gaming Tables
+Gaming Chairs
+Leisure Chairs
+Blog
+About
+Get a Quote
+Home › Office & Leisure Chairs
+Office & Leisure Chairs
+Wholesale visitor, training, task, executive, folding and banquet chairs — 100+ models, direct from our factory. Click a model to view the photo gallery, then request a quote.
+All
+Visitor & Training
+Task Chairs
+Executive
+Lounge
+Folding
+Banquet
+Yiwu shanqing E‑commerce Firm
+Gaming desks, chairs and office & leisure furniture from our own factory. Wholesale, OEM and ODM for global buyers; export handled from Yiwu, Zhejiang.
+Products
+Blog / Insights
+Request Quote
+Contact
+jojo@ezogear.com
+Tel / WhatsApp: 0086 15088255784
+Inquiry form
+© 2026 Yiwu shanqing E‑commerce Firm · Yiwu, Zhejiang, China · All prices quoted on inquiry.
+
+========================================================================
+URL: https://ezogear.com/n-gen-gaming-chair-review.html
+========================================================================
+Home
+Chairs
+Desks
+Leisure
+Blog
+Get a Quote
+Amazon Top-3 Brand Review · 2026
+N-GEN GAMING Chair Review: Strong Value and Easy Assembly, Undone by Gas Lifts and Thin Cushioning
+One of Amazon's top-selling gaming chairs with 4.5/5 across thousands of ratings: SGS-certified gas lift, linkage armrests and pull-out footrest vs. cylinder failures, seat padding and wobble.
+EZO Gear · Yiwu, Zhejiang
+Published 2026-12-29
+Reading time ~8 min
+← Back to Blog
+In this review
+Quick answer
+N-GEN GAMING at a glance
+What buyers praise
+What buyers complain about
+Develop a comparable chair
+FAQ
+Sources and method
+Quick answer. N-GEN GAMING (sold under the NEO CHAIR store) sits at #2 in Gaming Chairs on Amazon.com, with its Ace Black / NEXUS footrest model at 4.5/5 from ~4,370 ratings and the flip-up-arm APEX model at 4.5/5 from ~5,900 ratings and an Amazon's Choice badge, typically US$94–140. Buyers like the price, simple assembly, pull-out footrest, linkage or flip-up armrests, SGS-certified 300 lb gas lift and FSC-certified wood cushion core. The recurring complaints are gas-lift or tilt-mechanism failure within months ("sinks to the bottom whenever you sit in it"), thin seat padding (197 cushioning mentions, 130 negative on one listing), and mixed stability reports — some chairs lean to one side or fall apart within 8 months.
+Independent review, not a supplier claim: The brand reviewed on this page is an independent third party. Its name, logos and trademarks belong to their respective owner. EZO Gear is not an authorized supplier, licensee, distributor or affiliate of this brand, and no endorsement or manufacturing relationship is implied. We summarize publicly visible customer and reviewer feedback strictly as market research to show B2B buyers what specifications matter, and we use our own factory photography for our development offer. No third-party logo is reproduced as our own.
+Item
+Published / reported detail
+Rank
+#2 in Gaming Chairs; multiple models carry Amazon's Choice
+Key listings
+B0GLX92FFH (Ace Black, 4.5/5, ~4,370), B0D7M8GP2F (White, 4.5/5, ~3,974), B0C6N91J8T / B0h27Tb1B (APEX flip-up, 4.5/5, ~5,900)
+Price band
+~US$94–140 depending on model and color
+Gas lift / load
+SGS-certified gas lift, 300 lb (NGEN-N / NEXUS); BIFMA-certified components on APEX (275 lb)
+Core / upholstery
+FSC-certified wood cushion inner support; PU leather or breathable fabric variants
+Features
+Removable headrest, lumbar pillow, pull-out footrest (select models), linkage or flip-up armrests, 360° swivel
+N-GEN GAMING ergonomic gaming chair, product image shown for editorial review only. Trademark and image copyright belong to N-GEN GAMING / NEO CHAIR.
+What buyers and reviewers praise
+Value and easy setup. 346 of 426 value mentions are positive on the Ace Black model, and 438 buyers mention assembly mostly positively: "Love the color. Good price for the good quality. Rolls smoothly, height and width are great. Functions as advertised. Easy to put together. 5 stars."
+Footrest and recline for the price. On the NEXUS white model, buyers call out "amazing recline, great back support" and "the fold-out footrest is..." as standout features in a sub-US$100 chair; 117 of 160 back-support mentions are positive.
+Fit for smaller users and clean look. Several buyers note it works well for teens and smaller adults without overwhelming a room, and that the PU leather wipes clean: "It's soft, not too shiny, thick, and feels really nice to sit with shorts on."
+Certified components on paper. SGS-certified gas lift, FSC-certified wood core and BIFMA-certified components on the APEX variant give the listing concrete trust signals that budget competitors often lack.
+What buyers and reviewers complain about
+Gas lift and mechanism failures. "Good chair at first, cylinder failed within 6 months and now chair isn't adjustable anymore. Sinks to the bottom whenever you sit in it." Another: "The entire control mechanism broke leaving the chair wobbly and uncomfortable." Multiple reviews mention chairs falling apart within 8 months.
+Thin seat padding. On B0D7M8GP2F, 130 of 197 cushioning mentions are negative: "Seat is hard so I bought seat cushion for it," and "Good back support, but almost no butt cushion. I had to use a pillow because it was hurting my tailbone."
+Wobble and leaning. 293 stability mentions on the APEX model split 128 positive / 165 negative: "it wobbles and leans to one side, making it an uncomfortable experience for longer gaming sessions." Others report broken wheels two days out of the box or left-leaning chairs.
+Footrest and sizing limits. "The foot extension I do not care for — cumbersome, uncomfortable, and kind of low quality," notes one buyer; tall buyers say "It is not for tall users tho."
+What these complaints mean for your own product line
+N-GEN shows that certification badges and feature checklists win clicks, but component quality decides the rating. For a private-label chair targeting this US$90–140 band, the highest-return upgrades are a genuinely reliable Class 4 gas lift from a traceable supplier with a batch test record, a reinforced tilt mechanism with a positive lock, a multi-density seat cushion (at least 8–10 cm of graduated foam with a softer top layer), a square-footprint heavy-duty five-star base to stop side-lean, and a footrest with a real stopper and metal hinge instead of a friction slide. Documenting cycle-test results (gas lift, tilt, armrest) on your listing turns reliability from a hope into a selling point.
+Develop a comparable chair in your own brand
+If you are an importer, Amazon private-label seller or esports brand reading this review, the useful takeaway is not which logo to copy. It is which complaint you can remove from your own product. Every weakness listed above maps to a spec you can control: gas-lift grade, steel frame thickness, foam density and firmness, lumbar mechanism, armrest reinforcement, base width, upholstery abrasion rating, odor and low-VOC board and glue, and carton drop-test strength.
+Own factory · OEM / ODM
+EZO Gear builds gaming chairs to your specification
+We manufacture in our own factory and sell factory-direct, with export orders, contracts and shipping documents handled by our Yiwu sales office, Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行). Our catalogue carries 191 models across gaming desks, racing-style and ergonomic gaming chairs, and office/leisure chairs.
+OEM/ODM covers dimensions, load rating, foam firmness, lumbar and armrest hardware, fabric or PU leather, colorway, logo and retail packaging. MOQ 400 pcs per desk model, with flexible mixed-container options for chairs; FOB Ningbo. Pricing is quoted per inquiry.
+Request a quote →   jojo@ezogear.com  ·  Tel / WhatsApp 0086 15088255784
+Want the 2026 catalog + FOB Ningbo quotation?
+Send us the specs you want to improve — load capacity, foam firmness, armrest construction, upholstery, logo and target price band — and we will reply with matching models, a sample plan and an FOB quote.
+Contact EZO Gear →
+Frequently asked questions
+Are you an OEM supplier to N-GEN GAMING?
+No. N-GEN GAMING is an independent third party and its trademarks belong to their owner. EZO Gear has no authorization, license or supply relationship with them. This article is an independent review of publicly available feedback, used to explain what B2B buyers should specify when developing their own private-label range.
+Can you make a chair comparable to the N-GEN GAMING model under my own brand?
+Yes. We manufacture racing-style and ergonomic gaming chairs in our own factory to your dimensions, structure, foam firmness, upholstery, colorway, logo and retail packaging. We can specify gas-lift class, steel frame thickness, base load rating, lumbar mechanism and armrest reinforcement to target the exact failure points discussed above.
+What is your MOQ and can I mix models in one container?
+MOQ is 400 pcs per desk model; gaming chairs support flexible mixed-container MOQ, so you can combine several SKUs in one shipment. Pricing is quoted per inquiry based on model mix, quantity, customization and destination market.
+What are your shipping terms?
+FOB Ningbo, with export handled by our Yiwu sales office, Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行). Contact jojo@ezogear.com or WhatsApp 0086 15088255784 for a quote and lead time.
+Pros and cons are summarized from publicly visible Amazon.com / Amazon.eu customer review sections, the "Customers say" review-topic summaries, and published hands-on reviews, checked on 2026-12-29. Ratings, review counts, prices and best-seller ranks change over time. Short review phrases are quoted for factual reference; all opinions belong to their original reviewers. Brand names are used for factual market commentary only and all trademarks belong to their respective owners.
+Sources checked: Amazon.com Best Sellers in Gaming Chairs and Computer Gaming Chairs, N-GEN GAMING / NEO CHAIR listing "Customers say" topic summaries (B0GLX92FFH, B0D7M8GP2F, B0C6N91J8T, B0h27Tb1B), checked 29 December 2026.
+EZO Gear — gaming desks & chairs manufactured in our own factory, exported through Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行), Yiwu, Zhejiang, China. 191 models, OEM/ODM, MOQ 400 pcs per desk model, FOB Ningbo.
+jojo@ezogear.com  ·  Tel / WhatsApp 0086 15088255784  ·  Blog  ·  Contact
+
+========================================================================
+URL: https://ezogear.com/secretlab-titan-evo-review.html
+========================================================================
+Home
+Chairs
+Desks
+Leisure
+Blog
+Get a Quote
+Award-Winning Gaming Chair Review · 2026
+Secretlab TITAN Evo Review: What the Awards Get Right, What Owners Complain About, and the Specs to Beat
+A data-backed look at the multi-award-winning TITAN Evo — its 4-way built-in lumbar, cold-cure foam and magnetic head pillow, versus the firm seat, creaking joints and sizing complaints that show up in owner reviews.
+EZO Gear · Yiwu, Zhejiang
+Published 2026-12-29
+Reading time ~9 min
+← Back to Blog
+In this review
+Quick answer
+Secretlab TITAN Evo at a glance
+What buyers praise
+What buyers complain about
+Develop a comparable chair
+FAQ
+Sources and method
+Quick answer. The Secretlab TITAN Evo (Model Year 2025/2026, including the NanoGen™ Edition) is the most decorated mainstream gaming chair on the market — TechRadar Best in Class, CNET Platinum, Business Insider and Wirecutter praise, over 50 "Editor's Choice" awards, United States Ergonomics certification, and a 4.9/5 rating across roughly 57,500 reviews on Secretlab's own site. Buyers praise the 4-way built-in L-ADAPT™ lumbar, magnetic memory-foam head pillow, CloudSwap™ replaceable armrest tops and cold-cure foam. The consistent complaints are a very firm seat, occasional lower-back or tailbone soreness, creaking tilt mechanisms and loose or splitting armrests, leatherette that runs warm, and size charts that catch out buyers outside the Regular range. Independent owner aggregation puts recommendation at 62% of 325 verified verdicts — a genuinely good chair with a clearly defined comfort profile, not a universal one.
+Independent review, not a supplier claim: The brand reviewed on this page is an independent third party. Its name, logos and trademarks belong to their respective owner. EZO Gear is not an authorized supplier, licensee, distributor or affiliate of this brand, and no endorsement or manufacturing relationship is implied. We summarize publicly visible customer and reviewer feedback strictly as market research to show B2B buyers what specifications matter, and we use our own factory photography for our development offer. No third-party logo is reproduced as our own.
+Item
+Published / reported detail
+Model line
+TITAN Evo, Model Year 2025/2026; NanoGen™ Edition and licensed colorways
+Brand rating
+4.9 / 5 from ~57,500 reviews on Secretlab's regional stores
+Independent owner score
+62% of 325 verified owner verdicts recommend (ownersreview.com, July 2026)
+Awards / certification
+TechRadar Best In Class, CNET Platinum, Business Insider, Wirecutter; United States Ergonomics Certified
+Lumbar
+4-way L-ADAPT™ built-in system, height and depth adjustable, 57% more back coverage
+Headrest
+Magnetic memory-foam pillow, snaps on and slides along the backrest
+Armrests
+Full-metal 4D with CloudSwap™ magnetic replaceable tops
+Seat / sizes
+Patent-pending cold-cure foam; S / R / XL (Regular: 5'7"–6'2", under 220 lbs)
+Recline / warranty
+165° recline with multi-tilt lock; 3-year standard, extendable to 5 years
+Secretlab TITAN Evo, product image shown for editorial review only. Trademark and image copyright belong to Secretlab.
+What buyers and reviewers praise
+Adjustability that is actually built in. The 4-way L-ADAPT™ lumbar is integrated into the backrest instead of being a strap-on cushion that slides, and reviewers repeatedly call out the height/depth range as the chair's standout feature. On specpicks, "4-way built-in lumbar support, no strap-on cushion sliding around" is the top listed pro.
+Build quality and materials. Ownersreview aggregates 45 owners praising "excellent, sturdy build quality" and 30 praising the lumbar and armrest adjustability. Secretlab rates its NEO™ Hybrid Leatherette at 12x the abrasion durability of regular PU leather, and long-term owners back that up — one five-year heavy-use owner reports the chair still feels new.
+Comfort for long sessions — for the right sitter. 55 of 325 owners call it the most comfortable chair they have owned, and 25 credit it with relieving back pain. Business Insider: "I can't imagine going back to a regular office chair." Wirecutter: "the best combination of price, quality, and comfort."
+Replaceable wear parts and 3 sizes. CloudSwap™ armrest tops and an included magnetic head pillow mean worn soft parts can be swapped without replacing the chair, and S/R/XL sizing addresses a wider height range than most racing-style chairs.
+What buyers and reviewers complain about
+The seat is deliberately firm — and that divides buyers. "Seat very firm, hard as rock" is the #1 reported problem (55 of 325 owners, 17%). Owners compare it to a park bench and link it to lower-back, tailbone and glute pain; the foam reportedly never softens much over years of use. In a Secretlab EU review, a UK buyer writes: "quite comfortable if rather firm (as it's winter I've thrown a duvet over it, which solves all issues there)."
+Mechanical creaks and armrest failures. 30 of 325 owners report "creaking, splitting arms, tilt failures." One UK reviewer notes "a clonk from under the base where there seems to be play in the tilt mechanism, you can feel it right through the seat." Ownersreview also documents uneven warranty support, including a tilt control that snapped at four months.
+Sizing and heat. Regular is recommended for 5'7"–6'2" and under 220 lbs, while the Amazon listing says 285 lbs — owners at the edges report either thighs pinched by the sculpted seat base or backrest wings pushing shoulders forward. Leatherette also runs warmer than mesh or fabric over long sessions.
+Price and after-sales. 22 of 325 owners call it overpriced, and recent verdicts trend down (47% recommend in the last six months vs 62% overall). Delivery delays and missing items appear in recent EU reviews.
+What these complaints mean for your own product line
+TITAN Evo proves B2B buyers will pay for integrated, tool-free adjustability and replaceable wear parts — but it also shows how a single firmness decision can split an entire review base. If you are developing a private-label racing chair, the openings are a medium-firm cold-cure foam with better initial break-in, a reinforced tilt housing and metal armrest bracket to kill the clonk, wider seat-wing clearance for larger users, and a breathable fabric option alongside PU leather. Publishing a clear height/weight size chart and a tested load rating prevents the fit-related returns that plague this category.
+Develop a comparable chair in your own brand
+If you are an importer, Amazon private-label seller or esports brand reading this review, the useful takeaway is not which logo to copy. It is which complaint you can remove from your own product. Every weakness listed above maps to a spec you can control: gas-lift grade, steel frame thickness, foam density and firmness, lumbar mechanism, armrest reinforcement, base width, upholstery abrasion rating, odor and low-VOC board and glue, and carton drop-test strength.
+Own factory · OEM / ODM
+EZO Gear builds gaming chairs to your specification
+We manufacture in our own factory and sell factory-direct, with export orders, contracts and shipping documents handled by our Yiwu sales office, Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行). Our catalogue carries 191 models across gaming desks, racing-style and ergonomic gaming chairs, and office/leisure chairs.
+OEM/ODM covers dimensions, load rating, foam firmness, lumbar and armrest hardware, fabric or PU leather, colorway, logo and retail packaging. MOQ 400 pcs per desk model, with flexible mixed-container options for chairs; FOB Ningbo. Pricing is quoted per inquiry.
+Request a quote →   jojo@ezogear.com  ·  Tel / WhatsApp 0086 15088255784
+Want the 2026 catalog + FOB Ningbo quotation?
+Send us the specs you want to improve — load capacity, foam firmness, armrest construction, upholstery, logo and target price band — and we will reply with matching models, a sample plan and an FOB quote.
+Contact EZO Gear →
+Frequently asked questions
+Are you an OEM supplier to Secretlab?
+No. Secretlab is an independent third party and its trademarks belong to their owner. EZO Gear has no authorization, license or supply relationship with them. This article is an independent review of publicly available feedback, used to explain what B2B buyers should specify when developing their own private-label range.
+Can you make a chair comparable to the Secretlab model under my own brand?
+Yes. We manufacture racing-style and ergonomic gaming chairs in our own factory to your dimensions, structure, foam firmness, upholstery, colorway, logo and retail packaging. We can specify gas-lift class, steel frame thickness, base load rating, lumbar mechanism and armrest reinforcement to target the exact failure points discussed above.
+What is your MOQ and can I mix models in one container?
+MOQ is 400 pcs per desk model; gaming chairs support flexible mixed-container MOQ, so you can combine several SKUs in one shipment. Pricing is quoted per inquiry based on model mix, quantity, customization and destination market.
+What are your shipping terms?
+FOB Ningbo, with export handled by our Yiwu sales office, Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行). Contact jojo@ezogear.com or WhatsApp 0086 15088255784 for a quote and lead time.
+Pros and cons are summarized from publicly visible Amazon.com / Amazon.eu customer review sections, the "Customers say" review-topic summaries, and published hands-on reviews, checked on 2026-12-29. Ratings, review counts, prices and best-seller ranks change over time. Short review phrases are quoted for factual reference; all opinions belong to their original reviewers. Brand names are used for factual market commentary only and all trademarks belong to their respective owners.
+Sources checked: Secretlab regional product pages and customer reviews, ownersreview.com (325 verified owner verdicts, July 2026), specpicks.com (listing updated December 2026), TechRadar / CNET / Business Insider / Wirecutter award citations, and Secretlab EU customer reviews dated December 2026.
+EZO Gear — gaming desks & chairs manufactured in our own factory, exported through Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行), Yiwu, Zhejiang, China. 191 models, OEM/ODM, MOQ 400 pcs per desk model, FOB Ningbo.
+jojo@ezogear.com  ·  Tel / WhatsApp 0086 15088255784  ·  Blog  ·  Contact
+
+========================================================================
+URL: https://ezogear.com/tables.html
+========================================================================
+Home
+Gaming Tables
+Gaming Chairs
+Leisure Chairs
+Blog
+About
+Get a Quote
+Home › Gaming Tables
+Gaming, standing and office desks — manual crank, electric lift, fixed and RGB LED series, 45+ models. Click any model for full specs, then request a quote — pricing is shared on inquiry.
+All
+Electric lift
+Manual crank
+Fixed
+LED corner
+Yiwu shanqing E‑commerce Firm
+Yiwu, Zhejiang-based supplier of gaming desks and chairs. 191 models, wholesale, OEM and ODM.
+Products
+Blog / Insights
+Request Quote
+Contact
+jojo@ezogear.com
+Tel / WhatsApp: 0086 15088255784
+Inquiry form
+© 2026 Yiwu shanqing E‑commerce Firm · Yiwu, Zhejiang, China · All prices quoted on inquiry.
+
+========================================================================
+URL: https://ezogear.com/guides/wholesale-gaming-desk-supplier-china.html
+========================================================================
+Home
+Gaming Tables
+Gaming Chairs
+Leisure Chairs
+Guides
+Get a Quote
+Home / Blog / Insights / General Sourcing
+B2B BUYER'S GUIDE · General Sourcing
+Wholesale Gaming Desk Supplier in China — MOQ, OEM & FOB Guide | EZO Gear
+Quick answer: A wholesale gaming desk supplier in China typically offers electric height-adjustable, manual crank and fixed models, with MOQ around 400 pcs per model and FOB Ningbo shipment. EZO Gear, the export brand of our own gaming-furniture factory (export handled by Yiwu shanqing E‑commerce Firm), lists 46 table models with OEM/ODM customization (logo, colorway, packaging) and quotes FOB pricing per inquiry.
+Ask on WhatsApp →
+Send Inquiry by Email
+Browse 46 Table Models
+What to check before you pick a wholesale gaming desk supplier
+Buyers searching for a wholesale gaming desk supplier in China are usually comparing a short list of trading and supply companies. The useful question is not who shouts the lowest number, but who can hold a specification, ship on schedule and answer plainly about MOQ and customization. Four checks separate a workable supplier from a risky one.
+Model range and real specs. Ask for the exact size, height-adjustment range and motor type of each SKU, not a generic category photo. A supplier with a published model list lets you compare like for like.
+MOQ that fits your first order. Confirm the minimum per model and whether mixed models can share a container. This decides how many SKUs you can test on a first purchase.
+OEM/ODM scope. Get in writing which parts can be customized — logo, colorway, desktop finish, packaging — and whether there is a setup charge or a higher MOQ for custom versions.
+Honest company identity. Ask how the supplier is structured and who will be named on the contract. A supplier that states its entity clearly is easier to verify than one making grand claims.
+Gaming desk categories and specs in our catalogue
+Our table line covers 46 models grouped by how the height adjusts. Below are representative models from the catalogue so you can see the level of detail to expect when you request a full list.
+Model
+Size
+Adjustment
+MOQ
+Best for
+GT-14070-E
+140x70 cm
+Electric (72–118 cm)
+400 pcs
+Flagship electric desk, wide desktop
+GT-12060-E1
+120x60 cm
+Compact electric desk for smaller rooms
+GT-12060-E2
+Entry electric model, price tier option
+GT-12060-M
+Manual crank (56–79 cm)
+Budget height-adjustable without motor
+GT-10085-F
+100x85 cm
+Fixed
+Simple fixed desk, lowest mechanical complexity
+GT-CORNER-LED
+Corner
+Fixed with RGB LED
+Corner setup for gaming brands
+Specs are listed so a buyer can shortlist before requesting a quote. Final configuration, packaging and FOB pricing are quoted against your exact quantity and destination.
+MOQ, mixed models and how to plan a first container
+Most Chinese gaming desk suppliers set a minimum per model because production lines and packaging runs are scheduled per SKU. On this catalogue the desk MOQ is 400 pcs per model. If you want to test several sizes at once, ask about mixing models in one container rather than committing to a single SKU at a large volume.
+A practical first-order plan for a distributor or Amazon seller is to pick one or two core electric models plus one fixed entry model, then confirm how many cartons each takes and the total cubic metres before you book freight. Asking for carton dimensions and loading quantity up front avoids a nasty surprise on shipping cost — a desk is bulky, so volume often matters more than unit price.
+For chairs, the arrangement differs: our 20 gaming chair models support more flexible mixed-container ordering. If you are sourcing a desk-and-chair bundle for one market, discuss the two lines together so the container is planned as a single shipment.
+OEM and ODM: what you can customize
+Private-label buyers usually want the desk to look like their brand, not a catalogue item. Three levels of customization are typical:
+Logo application on the desktop, frame or packaging — the lowest-friction starting point.
+Colorway and finish — desktop color, frame color and, on LED models, lighting options.
+Packaging and manuals — retail box artwork, inserts and language-specific documentation for your market.
+Be explicit about which market you sell into. Voltage and plug standards for electric desks differ between the EU, UK, US and other regions, so state your destination country when you ask for a quotation. Getting this wrong on an electric height-adjustable desk is a costly mistake that a clear spec sheet prevents.
+Where EZO Gear fits
+EZO Gear is the export brand of our own gaming-furniture factory. Production is in-house; export sales, contracts and shipping documents are handled through our Yiwu sales office, Yiwu shanqing E‑commerce Firm (义乌珊情电子商务商行), Yiwu, Zhejiang, China. Verifiable facts you can check against our documents:
+191 models across gaming tables (46), gaming chairs (20) and office/leisure chairs (125) — a published catalogue, not a single catalog photo.
+MOQ 400 pcs per desk model, with mixed-container options for chairs.
+OEM/ODM on logo, colorway and packaging.
+FOB Ningbo shipment, with pricing quoted per inquiry rather than a generic public number.
+Direct contact: jojo@ezogear.com and WhatsApp +86 150 8825 5784.
+We manufacture in our own factory and sell factory-direct, so pricing, samples and quality all come from one source. We publish only verifiable facts — no claimed certifications, capacity figures or founding year without documents on file. If you need a specific specification check or a quote to compare against your current supplier, send your list and we will answer with the model-level detail.
+Related Buyer Guides & Catalog
+Gaming Tables catalog (46 models) →
+Gaming Chairs catalog (20 models) →
+Request a Quote →
+Frequently Asked Questions
+What is the MOQ for wholesale gaming desks?
+On the EZO Gear catalogue the MOQ is 400 pcs per desk model. Ask about mixing several models in one container if you want to test more than one SKU on a first order.
+Can I add my own logo and packaging to gaming desks?
+Yes. OEM/ODM covers logo, colorway and packaging. Contact us with your target market and quantity so we can confirm the customization scope and quote accordingly.
+Which port do you ship from and what is the trade term?
+FOB Ningbo. We quote FOB pricing per inquiry based on model mix, quantity and destination.
+Do you publish a fixed price list for gaming desks?
+No. Pricing is quoted per inquiry so it reflects your exact model mix, quantity, customization and destination market. Send your list and we will reply with an FOB quotation and lead time.
+Can I source gaming desks and chairs together in one order?
+Yes. Desks carry a 400 pcs per model MOQ while the 20 gaming chair models support more flexible mixed-container ordering, so we can plan a combined desk-and-chair container.
+Next Step — Get a Quotation
+Send us four things and we will reply with an FOB Ningbo quotation and lead time: (1) model SKU or target spec, (2) quantity, (3) destination market, and (4) logo / colorway / packaging requirements. If you are unsure which model fits, send a reference photo or link and we will propose a match.
+WhatsApp +86 150 8825 5784 →
+Open Inquiry Form
+Yiwu shanqing E‑commerce Firm
+EZO Gear is the export brand of our own gaming-furniture factory, with a 191-model catalogue. Wholesale, OEM and ODM, FOB Ningbo; export handled by Yiwu shanqing E‑commerce Firm.
+Explore
+Gaming TablesGaming Chairs
+Leisure ChairsBlog / Insights
+Request Quote
+Contact
+jojo@ezogear.com
+Tel / WhatsApp: 0086 15088255784
+Inquiry form
+© 2026 Yiwu shanqing E‑commerce Firm · Yiwu, Zhejiang, China · Prices quoted on inquiry.
+
+
+<!-- Corpus capped at 14 pages / 80379 bytes; see sitemap.xml for full URL list. -->
